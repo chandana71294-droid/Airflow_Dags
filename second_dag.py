@@ -6,7 +6,7 @@ from airflow.utils.trigger_rule import TriggerRule
 
 # Default arguments
 default_args = {
-    'owner': 'chandana',
+    'owner': 'chandu',
     'depends_on_past': False,
     'email_on_failure': False,
     'email_on_retry': False,
